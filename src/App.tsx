@@ -9,7 +9,7 @@ import {
 import {
   buildLargeExercisePool,
   createInstantDynamicScenario,
-  ExerciseItem
+  type ExerciseItem
 } from './questionsEngine';
 
 const CATEGORIES = [
